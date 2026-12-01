@@ -221,9 +221,8 @@ const ES_STRINGS = {
   "about.availLbl": "DISPONIBILIDAD",
   "about.availVal": "<strong>Disponibilidad inmediata · Jornada completa (40 h/semana)</strong><br />Abierto a puestos junior, prácticas, programas graduate y contratación a tiempo completo en ciberseguridad o ingeniería (presencial, híbrido o remoto).",
   "about.cvLbl": "CURRÍCULUM VITAE",
-  "about.cvDesc": "Descarga un resumen público en PDF sin datos sensibles o solicita el CV completo por privado.",
-  "about.cvBtn": 'Descargar CV público (PDF) <span aria-hidden="true">&#8599;</span>',
-  "about.cvFull": 'Solicitar CV completo <span aria-hidden="true">&#8599;</span>',
+  "about.cvDesc": "Disponible bajo solicitud privada para equipos de selección y responsables técnicos.",
+  "about.cvFull": 'Solicitar CV por correo <span aria-hidden="true">&#8599;</span>',
   "footer.eyebrow": "¿TIENES UN RETO DE SEGURIDAD?",
   "footer.cta": 'Hablemos <span aria-hidden="true">&#8599;</span>',
   "footer.loc": "ALICANTE, ESPAÑA · 2026",
@@ -428,14 +427,6 @@ function applyLanguage(lang, persist = true) {
   if (langToggle) {
     langToggle.textContent = currentLang === "es" ? "EN" : "ES";
     langToggle.setAttribute("aria-label", currentLang === "es" ? "Switch to English" : "Cambiar a español");
-  }
-
-  const cvDownloadLink = document.querySelector("#cv-download-link");
-  if (cvDownloadLink) {
-    cvDownloadLink.setAttribute(
-      "href",
-      currentLang === "es" ? "Den-Reanin-Gerasimov-CV-ES.pdf" : "Den-Reanin-Gerasimov-CV-EN.pdf",
-    );
   }
 
   const activePill = document.querySelector(".coverage-grid span.is-scanning");
