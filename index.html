@@ -7,11 +7,12 @@
     <meta name="theme-color" content="#f4f6f9" />
     <meta name="author" content="Den Reanin Gerasimov" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Den Reanin Gerasimov — Cybersecurity engineer in Alicante, Spain: AppSec, DAST, vulnerability assessment and DevSecOps. Ciberseguridad en Alicante." />
     <meta name="keywords" content="Den Reanin Gerasimov, Cybersecurity Engineer, Application Security, DAST, DevSecOps, Linux Security, Alicante, Ciberseguridad Alicante, AppSec España, Prácticas Ciberseguridad, ISC2 CC, Python" />
     <link rel="canonical" href="https://denreanin.me/" />
-    <link rel="icon" type="image/png" href="/D.png" />
-    <link rel="apple-touch-icon" href="/D.png" />
+    <link rel="icon" type="image/png" href="/favicon-180.png" />
+    <link rel="apple-touch-icon" href="/favicon-180.png" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://denreanin.me/" />
     <meta property="og:site_name" content="Den Reanin Gerasimov" />
@@ -101,7 +102,10 @@
     <header class="site-header">
       <div class="header-inner">
         <a class="wordmark" href="#top" aria-label="Den Reanin Gerasimov, home">
-          <img class="wordmark-logo" src="D.png" alt="" width="40" height="40" />
+          <picture class="wordmark-picture">
+            <source srcset="logo-80.webp" type="image/webp" />
+            <img class="wordmark-logo" src="logo-80.png" alt="" width="40" height="40" decoding="async" />
+          </picture>
           <span>DEN REANIN<br />GERASIMOV</span>
         </a>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
@@ -165,7 +169,7 @@
             <div class="featured-content">
               <div>
                 <p class="project-type">PYTHON · DAST · OWASP</p>
-                <h3>Gung12</h3>
+                <h4>Gung12</h4>
                 <p class="project-lede" data-t="gung.lede">A dynamic security scanner focused on web forms, with evidence-driven checks and reporting built for real workflows.</p>
                 <ul class="project-points">
                   <li data-t="gung.p1">12 vulnerability categories, including XSS, SQL injection and SSTI</li>
@@ -173,8 +177,8 @@
                   <li data-t="gung.p3">HTML, JSON and SARIF output for CI/CD workflows</li>
                 </ul>
                 <div class="project-links">
-                  <a href="https://github.com/DenReanin/gung12" target="_blank" rel="noreferrer" data-th="link.source">Source code <span aria-hidden="true">&#8599;</span></a>
-                  <a href="https://github.com/DenReanin/gung12/releases" target="_blank" rel="noreferrer" data-th="link.releases">Releases <span aria-hidden="true">&#8599;</span></a>
+                  <a href="https://github.com/DenReanin/gung12" target="_blank" rel="noopener noreferrer" data-th="link.source">Source code <span aria-hidden="true">&#8599;</span></a>
+                  <a href="https://github.com/DenReanin/gung12/releases" target="_blank" rel="noopener noreferrer" data-th="link.releases">Releases <span aria-hidden="true">&#8599;</span></a>
                 </div>
               </div>
               <div class="gung-preview" aria-label="Gung12 capability summary">
@@ -218,11 +222,11 @@
             <div class="featured-knotic-copy">
               <div>
                 <p class="project-type">REACT · FASTAPI · GEMINI / LLAMA</p>
-                <h3>Kno-Tic</h3>
+                <h4>Kno-Tic</h4>
               </div>
               <p class="project-lede" data-t="knotic.lede">A phishing and social-engineering analysis app that turns messages, URLs and screenshots into understandable risk reports.</p>
             </div>
-            <div class="project-links knotic-links"><a href="https://github.com/DenReanin/Kno-Tic" target="_blank" rel="noreferrer" data-th="link.source">Source code <span aria-hidden="true">&#8599;</span></a></div>
+            <div class="project-links knotic-links"><a href="https://github.com/DenReanin/Kno-Tic" target="_blank" rel="noopener noreferrer" data-th="link.source">Source code <span aria-hidden="true">&#8599;</span></a></div>
             <div class="featured-bottom"><span>02 / 03</span><span data-t="knotic.bottom">INDIVIDUAL PROJECT</span></div>
           </article>
 
@@ -230,14 +234,14 @@
             <div class="mod-mark" aria-hidden="true"><span>MOD</span><span>GUARD</span></div>
             <div class="mod-copy">
               <p class="project-type">PYTHON · FASTAPI · CRYPTOGRAPHY</p>
-              <h3>MOD_GUARD</h3>
+              <h4>MOD_GUARD</h4>
               <p class="project-lede" data-t="mod.lede">A team-built secure file repository exploring end-to-end encryption, multi-factor authentication and tamper-evident audit logs.</p>
               <div class="mod-specs" aria-label="MOD_GUARD security architecture">
                 <div><span data-t="mod.s1Lbl">ENCRYPTION</span><strong>AES-256-GCM · RSA-OAEP · PBKDF2</strong></div>
                 <div><span data-t="mod.s2Lbl">ACCESS</span><strong data-t="mod.s2Val">TOTP MFA · JWT · 5-level RBAC</strong></div>
                 <div><span data-t="mod.s3Lbl">AUDIT</span><strong data-t="mod.s3Val">RSA-PSS · SHA-256 hash chain</strong></div>
               </div>
-              <div class="project-links"><a href="https://github.com/erf23-ua/MOD_GUARD" target="_blank" rel="noreferrer" data-th="mod.link">Team repository <span aria-hidden="true">&#8599;</span></a></div>
+              <div class="project-links"><span class="project-private" data-t="mod.private">Private team repository · Available on request</span></div>
             </div>
             <div class="featured-bottom"><span>03 / 03</span><span data-t="mod.bottom">GROUP PROJECT</span></div>
           </article>
@@ -259,8 +263,8 @@
             <p data-t="ct.desc">An interactive learning platform for propositional logic and natural deduction, with visual formulas, truth tables and guided proof workflows.</p>
             <p class="multimedia-stack">Angular <i>&middot;</i> Blockly <i>&middot;</i> D3.js <i>&middot;</i> KaTeX</p>
             <div class="project-links multimedia-links">
-              <a href="https://code-tracer.vercel.app/" target="_blank" rel="noreferrer" data-th="link.demo">Live demo <span aria-hidden="true">&#8599;</span></a>
-              <a href="https://github.com/DenReanin/code-tracer" target="_blank" rel="noreferrer" data-th="link.srcShort">Source <span aria-hidden="true">&#8599;</span></a>
+              <a href="https://code-tracer.vercel.app/" target="_blank" rel="noopener noreferrer" data-th="link.demo">Live demo <span aria-hidden="true">&#8599;</span></a>
+              <a href="https://github.com/DenReanin/code-tracer" target="_blank" rel="noopener noreferrer" data-th="link.srcShort">Source <span aria-hidden="true">&#8599;</span></a>
             </div>
           </article>
           <article class="multimedia-project">
@@ -273,9 +277,9 @@
             <h4>FieldMaster</h4>
             <p data-t="fm.desc">A platform for designing and analysing sports plays, powered by a custom WebGL engine for 3D scenes, interaction and animation.</p>
             <p class="multimedia-stack">Angular <i>&middot;</i> WebGL <i>&middot;</i> Django <i>&middot;</i> MySQL</p>
-            <p class="multimedia-note" data-t="fm.note">The public repository is a non-operational snapshot with services disabled.</p>
+            <p class="multimedia-note" data-t="fm.note">Private team repository (non-operational demo snapshot; details available on request).</p>
             <div class="project-links multimedia-links">
-              <a href="https://github.com/DenReanin/fieldmaster_abp" target="_blank" rel="noreferrer" data-th="fm.repo">Demo repository <span aria-hidden="true">&#8599;</span></a>
+              <span class="archive-card-private" data-t="fm.private">Private repository</span>
             </div>
           </article>
           <article class="multimedia-project">
@@ -297,8 +301,8 @@
             <p data-t="neo.desc">A 3D visualisation of near-Earth objects with animated orbits, asteroid selection and filters for potentially hazardous objects.</p>
             <p class="multimedia-stack">Angular <i>&middot;</i> Three.js <i>&middot;</i> TypeScript <i>&middot;</i> NASA API</p>
             <div class="project-links multimedia-links">
-              <a href="https://space-app-devmediators.vercel.app/" target="_blank" rel="noreferrer" data-th="link.demo">Live demo <span aria-hidden="true">&#8599;</span></a>
-              <a href="https://github.com/DenReanin/space-app" target="_blank" rel="noreferrer" data-th="link.srcShort">Source <span aria-hidden="true">&#8599;</span></a>
+              <a href="https://space-app-devmediators.vercel.app/" target="_blank" rel="noopener noreferrer" data-th="link.demo">Live demo <span aria-hidden="true">&#8599;</span></a>
+              <a href="https://github.com/DenReanin/space-app" target="_blank" rel="noopener noreferrer" data-th="link.srcShort">Source <span aria-hidden="true">&#8599;</span></a>
             </div>
           </article>
         </div>
@@ -359,7 +363,7 @@
             <p class="eyebrow" data-t="arch.eyebrow">03 / PROJECT ARCHIVE</p>
             <h2 id="archive-title" data-t="arch.title">More things I've built.</h2>
           </div>
-          <a class="text-link archive-github" href="https://github.com/DenReanin?tab=repositories" target="_blank" rel="noreferrer" data-th="arch.github">All public repositories <span aria-hidden="true">&#8599;</span></a>
+          <a class="text-link archive-github" href="https://github.com/DenReanin?tab=repositories" target="_blank" rel="noopener noreferrer" data-th="arch.github">All public repositories <span aria-hidden="true">&#8599;</span></a>
         </div>
         <div class="archive-tools">
           <div class="filter-list" role="group" aria-label="Filter projects">
@@ -416,7 +420,7 @@
           <div class="resume-fact">
             <p class="detail-label" data-t="exp.htbLbl">HANDS-ON LEARNING</p>
             <p data-t="exp.htbVal">Hack The Box labs in web exploitation, privilege escalation and vulnerability assessment.</p>
-            <a class="text-link htb-inline-link" href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noreferrer" data-th="exp.htbLink">Hack The Box profile <span aria-hidden="true">&#8599;</span></a>
+            <a class="text-link htb-inline-link" href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noopener noreferrer" data-th="exp.htbLink">Hack The Box profile <span aria-hidden="true">&#8599;</span></a>
           </div>
           <div class="resume-fact">
             <p class="detail-label" data-t="exp.langLbl">LANGUAGES</p>
@@ -572,8 +576,8 @@
             <p class="portrait-caption" data-t="about.portraitCap">Den Reanin Gerasimov · MSc Cybersecurity</p>
             <p class="about-copy" data-t="about.copy">My background in Multimedia Engineering shaped how I approach technical work: understand the system, make the experience clear, and build for the person using it. I now focus on application security, Linux hardening and security automation.</p>
             <div class="about-social-links">
-              <a class="text-link" href="https://www.linkedin.com/in/den-reanin-gerasimov" target="_blank" rel="noreferrer" data-th="about.linkedin">Connect on LinkedIn <span aria-hidden="true">&#8599;</span></a>
-              <a class="text-link" href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noreferrer" data-th="about.htb">Hack The Box <span aria-hidden="true">&#8599;</span></a>
+              <a class="text-link" href="https://www.linkedin.com/in/den-reanin-gerasimov" target="_blank" rel="noopener noreferrer" data-th="about.linkedin">Connect on LinkedIn <span aria-hidden="true">&#8599;</span></a>
+              <a class="text-link" href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noopener noreferrer" data-th="about.htb">Hack The Box <span aria-hidden="true">&#8599;</span></a>
             </div>
           </aside>
           <div class="about-details">
@@ -611,7 +615,7 @@
 
     <footer class="site-footer section-wrap">
       <div><p class="eyebrow" data-t="footer.eyebrow">HAVE A SECURITY CHALLENGE?</p><a class="footer-email" href="mailto:dengerasimov03.m@gmail.com" data-th="footer.cta">Let's talk about it <span aria-hidden="true">&#8599;</span></a></div>
-      <div class="footer-meta"><a href="mailto:dengerasimov03.m@gmail.com">dengerasimov03.m@gmail.com</a><a href="https://github.com/DenReanin" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/den-reanin-gerasimov" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noreferrer">Hack The Box</a><span data-t="footer.loc">ALICANTE, SPAIN · 2026</span></div>
+      <div class="footer-meta"><a href="mailto:dengerasimov03.m@gmail.com">dengerasimov03.m@gmail.com</a><a href="https://github.com/DenReanin" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/den-reanin-gerasimov" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://profile.hackthebox.com/profile/019e36f0-a42a-7006-b0c9-bdeb4e6c5534" target="_blank" rel="noopener noreferrer">Hack The Box</a><span data-t="footer.loc">ALICANTE, SPAIN · 2026</span></div>
     </footer>
   </body>
 </html>

@@ -55,7 +55,7 @@ const ES_STRINGS = {
   "knotic.lede": "Aplicación de análisis de phishing e ingeniería social que convierte mensajes, URLs y capturas en informes de riesgo comprensibles.",
   "knotic.bottom": "PROYECTO INDIVIDUAL",
   "mod.lede": "Repositorio seguro colaborativo centrado en cifrado de extremo a extremo, autenticación multifactor y registros de auditoría verificables.",
-  "mod.link": 'Repositorio del equipo <span aria-hidden="true">&#8599;</span>',
+  "mod.private": "Repositorio privado de equipo · Disponible bajo solicitud",
   "mod.bottom": "PROYECTO EN EQUIPO",
   "mod.s1Lbl": "CIFRADO",
   "mod.s2Lbl": "ACCESO",
@@ -76,9 +76,8 @@ const ES_STRINGS = {
   "fm.cap": "ESCENA <i>&middot;</i> CÁMARA <i>&middot;</i> REPRODUCCIÓN",
   "fm.metaR": "VERSIÓN DEMO",
   "fm.desc": "Plataforma para diseñar y analizar jugadas deportivas mediante un motor WebGL propio con escenas 3D, interacción y animación.",
-  "fm.repo": 'Repositorio demo <span aria-hidden="true">&#8599;</span>',
-  "fm.web": 'Cliente web <span aria-hidden="true">&#8599;</span>',
-  "fm.note": "El repositorio público es una instantánea demo con los servicios desactivados.",
+  "fm.private": "Repositorio privado",
+  "fm.note": "Repositorio privado de equipo (instantánea demo no operativa; detalles disponibles bajo solicitud).",
   "neo.lbl": "OBJETOS CERCANOS / DATOS EN VIVO",
   "neo.cap": "API NASA <i>&middot;</i> ÓRBITAS <i>&middot;</i> 3D",
   "neo.desc": "Visualización 3D de objetos cercanos a la Tierra con órbitas animadas, selección de asteroides y filtros de peligrosidad.",
@@ -265,7 +264,6 @@ const projects = [
     stack: "JavaScript · Security fundamentals",
     links: [
       { label: { en: "Study site", es: "Sitio de estudio" }, href: "https://samuel2793.github.io/ISC2-CC/" },
-      { label: { en: "Repository", es: "Repositorio" }, href: "https://github.com/DenReanin/ISC2-CC" },
     ],
   },
   {
@@ -379,7 +377,7 @@ function renderProjects() {
   const privBadge = currentLang === "es" ? "Repositorio privado" : "Private repository";
   projectGrid.innerHTML = visibleProjects.map((project) => {
     const linkItems = project.links
-      .map((link) => `<a href="${escapeHtml(link.href)}" target="_blank" rel="noreferrer">${escapeHtml(link.label[currentLang])} <span aria-hidden="true">&#8599;</span></a>`)
+      .map((link) => `<a href="${escapeHtml(link.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label[currentLang])} <span aria-hidden="true">&#8599;</span></a>`)
       .join("");
     const privateTag = project.privateNote
       ? `<span class="archive-card-private">${privBadge}</span>`
