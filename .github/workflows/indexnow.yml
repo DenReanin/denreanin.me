@@ -1,0 +1,33 @@
+name: Notify IndexNow
+
+on:
+  page_build:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit URLs to IndexNow
+        run: |
+          status=$(curl -sS -o /tmp/indexnow_resp.txt -w "%{http_code}" \
+            -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d '{
+              "host": "denreanin.me",
+              "key": "22d7b0d6e05634c8bfba0fe8f1937639",
+              "keyLocation": "https://denreanin.me/22d7b0d6e05634c8bfba0fe8f1937639.txt",
+              "urlList": [
+                "https://denreanin.me/"
+              ]
+            }')
+          echo "IndexNow HTTP status: $status"
+          cat /tmp/indexnow_resp.txt
+          echo ""
+          if [ "$status" != "200" ] && [ "$status" != "202" ]; then
+            echo "IndexNow submission failed with HTTP $status"
+            exit 1
+          fi
